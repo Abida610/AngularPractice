@@ -1,0 +1,19 @@
+<div class="title-box-colored" style="display: flex;
+  flex-direction: column;  
+  align-items: center;      
+  justify-content: center;">
+ 
+<div 
+  class="color-circle" 
+  [style.backgroundColor]="currentColor"
+  style="width:200px; height:100px; margin-bottom:10px;">
+</div>
+
+
+<input #colorInput type="text" placeholder="Tape une couleur" 
+       (input)="currentColor = colorInput.value">
+
+<br><br>
+
+<button (click)="resetColor()" class="btn">Réinitialiser</button>
+</div>
