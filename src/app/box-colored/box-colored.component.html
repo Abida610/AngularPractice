@@ -5,13 +5,13 @@
  
 <div 
   class="color-circle" 
-  [style.backgroundColor]="currentColor"
+  [style.backgroundColor]="currentColor()"
   style="width:200px; height:100px; margin-bottom:10px;">
 </div>
 
 
 <input #colorInput type="text" placeholder="Tape une couleur" 
-       (input)="currentColor = colorInput.value">
+       (input)="currentColor.set(colorInput.value)">
 
 <br><br>
 

@@ -1,0 +1,33 @@
+.ttc-calculator {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ttc-calculator h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.ttc-calculator label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.ttc-calculator input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.ttc-calculator p {
+  margin: 10px 0;
+  font-size: 16px;
+}

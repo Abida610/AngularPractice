@@ -1,0 +1,11 @@
+<div class="ttc-calculator">
+  <h2>TTC Calculator</h2>
+  <label for="priceHT">Price HT:</label>
+  <input #priceHT type="number" id="priceHT" (input)="updatePriceHT(priceHT.value)" placeholder="0" />
+    <label for ="quantity">Quantity:</label>
+  <input #quantity type="number" id="quantity" (input)="updateQuantity(quantity.value)" placeholder="1" />
+  <label for="taxRate">Tax Rate (%):</label>
+  <input #taxRate type="number" id="taxRate" (input)="updateTvaRate(taxRate.value)" placeholder="18"/>
+  <p>Total TTC after discount: {{ priceTTC()}}</p>
+  <p>Discount: {{ discount() * 100}}% </p>
+</div>
