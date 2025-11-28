@@ -1,0 +1,82 @@
+<div class="d-flex justify-content-center my-4">
+    <div class="card-container position-relative" style="width: 320px;">
+        <div class="card shadow-lg border-0">
+
+            <!-- FRONT SIDE -->
+            <div class="front p-3 text-center">
+
+                <!-- User Avatar -->
+                <div class="my-3">
+                    <img class="rounded-circle border mb-3" [src]="'assets/images/' + personne().path"
+                        alt="{{ personne().firstname }} {{ personne().name }}"
+                        style="width: 120px; height: 120px; object-fit: cover;">
+                </div>
+
+                <!-- Main Content -->
+                <div class="content">
+                    <h3 class="name fw-bold mb-1">
+                        {{ personne().firstname }} {{ personne().name }}
+                    </h3>
+
+                    <p class="text-muted mb-1">
+                        <strong>Job:</strong> {{ personne().job || 'Non spécifié' }}
+                    </p>
+
+                    <p class="text-muted mb-1">
+                        <strong>Age:</strong> {{ personne().age }} ans
+                    </p>
+
+                    <p class="text-muted">
+                        <strong>CIN:</strong> {{ personne().cin }}
+                    </p>
+                </div>
+            </div>
+
+            <!-- BACK SIDE -->
+            <div class="back p-3 text-center">
+
+                <div class="header mb-2">
+                    <h5 class="motto fst-italic">
+                        "Information Personnelle"
+                    </h5>
+                </div>
+
+                <div class="content">
+                    <div class="main">
+
+                        <h4 class="fw-semibold">
+                            Identité
+                        </h4>
+
+                        <p class="mb-1 text-muted">
+                            <strong>ID:</strong> {{ personne().id }}
+                        </p>
+
+                        <p class="mb-1 text-muted">
+                            <strong>Nom:</strong> {{ personne().name }}
+                        </p>
+
+                        <p class="mb-1 text-muted">
+                            <strong>Prénom:</strong> {{ personne().firstname }}
+                        </p>
+
+                        <p class="mb-1 text-muted">
+                            <strong>Âge:</strong> {{ personne().age }} ans
+                        </p>
+
+                        <p class="mb-1 text-muted">
+                            <strong>CIN:</strong> {{ personne().cin }}
+                        </p>
+
+                        <p class="mb-1 text-muted">
+                            <strong>Profession:</strong> {{ personne().job }}
+                        </p>
+
+                    </div>
+                </div>
+
+            </div> <!-- END BACK -->
+
+        </div> <!-- END CARD -->
+    </div>
+</div>

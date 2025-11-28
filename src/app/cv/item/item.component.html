@@ -1,0 +1,10 @@
+<li class="list-group-item d-flex align-items-center gap-3" role="button" (click)="selectPersonne()">
+
+    <img src="assets/images/{{ personne().path }}" alt="{{ personne().firstname }} {{ personne().name }}"
+        class="rounded-circle" width="55" height="55" style="object-fit: cover;">
+
+    <div class="fw-semibold">
+        {{ personne().firstname }} {{ personne().name }}
+    </div>
+
+</li>

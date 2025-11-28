@@ -1,56 +1,55 @@
+<div class="d-flex">
+  <div class="form-section">
+    <h3>Informations de la carte</h3>
 
-<div class="form-section">
-  <h3>Informations de la carte</h3>
-  <label>Nom :</label>
-  <input [(ngModel)]="name" type="text" placeholder="Votre nom">
+    <label>Nom :</label>
+    <input [(ngModel)]="name" type="text" placeholder="Votre nom">
 
-  <label>Poste :</label>
-  <input [(ngModel)]="jobTitle" type="text" placeholder="Votre poste">
+    <label>Poste :</label>
+    <input [(ngModel)]="jobTitle" type="text" placeholder="Votre poste">
 
-  <label>Email :</label>
-  <input [(ngModel)]="email" type="email" placeholder="Votre email">
-
-  <label>Téléphone :</label>
-  <input [(ngModel)]="phoneNumber" type="text" placeholder="Votre téléphone">
-
-  <label>Entreprise :</label>
-  <input [(ngModel)]="companyName" type="text" placeholder="Votre entreprise">
     <label>URL de l'image :</label>
-  <input [(ngModel)]="imageUrl" type="text" placeholder="URL de l'image">
-    <label>Citation / Slogan :</label>
-  <input [(ngModel)]="motto" placeholder="Citation / Slogan">
-  <label>Compétences / Description :</label>
-  <input [(ngModel)]="description" placeholder="Description">
-</div>
+    <input [(ngModel)]="imageUrl" type="text" placeholder="URL de l'image">
 
-<hr>
-<div class="card-container">
-  <div class="card">
-    <!-- FRONT -->
-    <div class="front">
-      <div class="cover">
-      
-      </div>
-      <div class="user">
-        <img class="img-circle" [src]="imageUrl || 'assets/default-profile.png'"/>
-      </div>
-      <div class="content">
-        <div class="main">
-          <h3 class="name">{{ name || 'Nom Prénom' }}</h3>
-          <p class="profession">{{ jobTitle || 'Poste' }}</p>
-          <p class="text-center">{{ motto || '"Votre slogan ici"' }}</p>
+    <label>Citation / Slogan :</label>
+    <input [(ngModel)]="motto" placeholder="Citation / Slogan">
+
+    <label>Travail :</label>
+    <input [(ngModel)]="jobDescription" type="text" placeholder="Votre travail">
+
+    <label>Compétences / Description :</label>
+    <input [(ngModel)]="description" placeholder="Description">
+  </div>
+
+  <div class="card-container">
+    <div class="card">
+      <!-- FRONT -->
+      <div class="front">
+        <div class="cover">
+
+        </div>
+        <div class="user">
+          <img class="rounded-circle" style="width: 100px; height: 100px;" [src]="imageUrl || 'default-profile.png' " />
+        </div>
+        <div class="content">
+          <div class="main">
+            <h3 class="name">{{ name || 'Nom Prénom' }}</h3>
+            <p class="profession">{{ jobTitle || 'Poste' }}</p>
+            <p class="text-center">{{ motto || '"Votre slogan ici"' }}</p>
+          </div>
         </div>
       </div>
-    </div>
-    <!-- BACK -->
-    <div class="back">
-      <div class="header">
-        <h5 class="motto">{{ motto || '"To be or not to be..."' }}</h5>
-      </div>
-      <div class="content">
-        <div class="main">
-          <h4 class="text-center">Job Description</h4>
-          <p class="text-center">{{ description || 'Compétences...' }}</p>
+
+      <!-- BACK -->
+      <div class="back">
+        <div class="header">
+          <h5 class="motto">{{ motto || '"To be or not to be..."' }}</h5>
+        </div>
+        <div class="content">
+          <div class="main">
+            <h4 class="text-center">{{jobDescription || "Job Description"}}</h4>
+            <p class="text-center">{{ description || 'Compétences...' }}</p>
+          </div>
         </div>
       </div>
     </div>

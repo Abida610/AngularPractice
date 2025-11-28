@@ -1,4 +1,4 @@
-import { Component,signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 @Component({
   selector: 'app-box-colored',
@@ -7,11 +7,14 @@ import { Component,signal } from '@angular/core';
   styleUrl: './box-colored.component.css'
 })
 export class BoxColoredComponent {
-   currentColor = signal<string>('lightgray');  
-
-  defaultColor: string = 'lightgray';  
+  currentColor = signal<string>('lightgray');
+  defaultColor: string = 'lightgray';
 
   resetColor() {
     this.currentColor.set(this.defaultColor);
+  }
+
+  changeColor(inputValue: HTMLInputElement) {
+    this.currentColor.set(inputValue.value);
   }
 }

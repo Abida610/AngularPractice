@@ -1,11 +1,11 @@
 .form-section {
-  max-width: 400px;
+  width: 30%;
   margin: 20px auto;
   padding: 25px;
   background: #ffffff;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
 }
 
 .form-section h3 {
@@ -35,15 +35,11 @@
 .form-section input:focus {
   border-color: #007bff;
   outline: none;
-  box-shadow: 0 0 6px rgba(0,123,255,0.3);
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
 }
 
 .form-section input::placeholder {
   color: #aaa;
   font-style: italic;
-}
-.card-container {
-  width: 350px;           
-  margin: 20px auto;      
 }
 

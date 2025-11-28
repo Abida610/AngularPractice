@@ -295,6 +295,11 @@ body {
     color: #555;
 }
 
+.card-container {
+  width: 25%;
+  margin: auto;
+}
+
 
 /*       Fix bug for IE      */
 
